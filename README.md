@@ -1,7 +1,7 @@
 # Kushal Dave
 
 AI/ML Engineer building production LLM & agentic systems at [ReferU.AI](https://referu.ai).
-MS CS @ George Washington University '26 · Springer IEA 2024 published · Indian patent filed.
+MS CS @ George Washington University '26 · Springer IEA 2024 published · Patent filed.
 
 **What I work on**
 - 🤖 Multi-agent orchestration — LangGraph + CrewAI platform matching 200+ attorneys in production
