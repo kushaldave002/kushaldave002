@@ -15,4 +15,4 @@ MS CS @ George Washington University '26 · Springer IEA 2024 published · India
 | [rl-code-reviewer](https://github.com/kushaldave002/rl-code-reviewer) | End-to-end RLHF: reward model → PPO → served with FastAPI/MLflow/CI |
 | [bandit-dynamic-pricing](https://github.com/kushaldave002/Dynamic-Retail-Pricing-via-Multi-Armed-Bandits-MAB-) | RL bandits on real retail data, +18% vs. static baseline |
 
-📫 k.dave1@gwu.edu · [LinkedIn](https://linkedin.com/in/iamkushaldave)  [Portfolio](https://kushaldave02.com/)
+📫 k.dave1@gwu.edu · [LinkedIn](https://linkedin.com/in/iamkushaldave) · [Portfolio](https://kushaldave02.com/)
